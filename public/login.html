@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Flappy Bird</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="form-page" data-page="login">
+    <main class="form-box">
+        <h1>🐦 Player Login</h1>
+        <p id="formMessage" class="message" role="status"></p>
+        <form data-action="login">
+            <input type="hidden" name="csrf_token" value="">
+            <input type="email" name="email" placeholder="Email address"
+                   autocomplete="email" required>
+            <input type="password" name="password" placeholder="Password"
+                   autocomplete="current-password" required>
+            <button type="submit">Login</button>
+        </form>
+        <p>New player? <a href="register.html">Create an account</a></p>
+    </main>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>

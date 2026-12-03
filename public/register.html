@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Flappy Bird</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="form-page" data-page="register">
+    <main class="form-box">
+        <h1>🐦 Create Account</h1>
+        <p>Join Flappy Bird!</p>
+        <p id="formMessage" class="message" role="status"></p>
+        <form data-action="register" autocomplete="off">
+            <input type="hidden" name="csrf_token" value="">
+            <input type="text" name="username" placeholder="Choose username"
+                   maxlength="50" autocomplete="off" required>
+            <input type="email" name="email" placeholder="Email address"
+                   maxlength="100" autocomplete="email" required>
+            <input type="password" name="password" placeholder="Password (minimum 6 characters)"
+                   autocomplete="new-password" required>
+            <button type="submit">Register</button>
+        </form>
+        <p>Already registered? <a href="login.html">Login here</a></p>
+    </main>
+    <script src="assets/js/auth.js"></script>
+</body>
+</html>
